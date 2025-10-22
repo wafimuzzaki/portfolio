@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Wafi Muzzaki — Futuristic Portfolio</title>
+<link rel="icon" href="favicon.ico" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div id="intro" class="intro"><div class="intro-box"><h2 id="introText"></h2></div></div>
+<video id="bgVideo" class="bg-video" autoplay muted loop playsinline><source src="tech-bg.mp4" type="video/mp4"></video>
+<img id="bgFallback" src="portfolio1.jpg" class="bg-fallback" alt="fallback">
+<nav class="nav"><div class="nav-inner"><div class="brand">Wafi Muzzaki</div><ul class="nav-links"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Portfolio</a></li><li><a href="#contact">Contact</a></li></ul><button class="nav-toggle">☰</button></div></nav>
+<main>
+<section id="home" class="section hero">
+  <div class="hero-inner">
+    <div class="hero-left"><div class="portrait-ring"><img src="profile.jpg" class="profile" alt="profile"><div class="ring ring-1"></div><div class="ring ring-2"></div></div></div>
+    <div class="hero-right"><p class="greet">Hello, It's Me</p><h1 class="name neon">Wafi Muzzaki</h1><p class="role">And I am a <span id="typed" class="typed"></span></p><div class="hero-cta"><a class="btn-primary" href="#about">About Me</a><a class="btn-ghost" href="#projects">See Projects</a></div></div>
+  </div>
+</section>
+
+<section id="about" class="section panel reveal">
+  <h2 class="section-title">About Me</h2>
+  <div class="about-robot-wrap"><img id="robot" src="robot-head.png" class="robot-img" alt="robot"><div id="robotBubble" class="robot-bubble">Hello! I'm your AI assistant 🤖</div></div>
+  <div class="about-grid"><div class="about-photo"><img src="profile.jpg" alt="Wafi"></div><div class="about-text"><p><strong>Hi! I'm Wafi Muzzaki.</strong> A vocational student passionate about technology. I build websites, experiment with robotics, and learn machine learning.</p><h3>Motivation & Goals</h3><ul class="about-list"><li>Short-term: deepen ML knowledge and build projects.</li><li>Long-term: become a Machine Learning Engineer and study abroad.</li></ul></div></div>
+</section>
+
+<section id="skills" class="section reveal">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill"><div class="skill-head"><img src="favicon.ico" class="skill-icon" alt="icon"><span>Python</span><span class="percent">80%</span></div><div class="bar"><div class="bar-fill" style="width:0" data-width="80"></div></div></div>
+    <div class="skill"><div class="skill-head"><img src="favicon.ico" class="skill-icon" alt="icon"><span>HTML & CSS</span><span class="percent">90%</span></div><div class="bar"><div class="bar-fill" style="width:0" data-width="90"></div></div></div>
+    <div class="skill"><div class="skill-head"><img src="favicon.ico" class="skill-icon" alt="icon"><span>JavaScript</span><span class="percent">85%</span></div><div class="bar"><div class="bar-fill" style="width:0" data-width="85"></div></div></div>
+    <div class="skill"><div class="skill-head"><img src="favicon.ico" class="skill-icon" alt="icon"><span>Robotics</span><span class="percent">70%</span></div><div class="bar"><div class="bar-fill" style="width:0" data-width="70"></div></div></div>
+  </div>
+</section>
+
+<section id="projects" class="section reveal">
+  <h2>Portfolio</h2>
+  <div class="projects-grid">
+    <article class="card" data-img="portfolio1.jpg" data-title="Modern Portfolio" data-tech="HTML, CSS, JS" data-purpose="Create a professional online identity." data-desc="Interactive personal website."><div class="card-top"><i class="fa-solid fa-laptop-code"></i></div><h3>Modern Portfolio</h3><p class="card-short">Personal website to showcase work.</p><button class="btn-detail">View Details</button></article>
+    <article class="card" data-img="portfolio2.jpg" data-title="EduLearn" data-tech="HTML, CSS, JS" data-purpose="Make learning fun." data-desc="Educational platform with quizzes."><div class="card-top"><i class="fa-solid fa-graduation-cap"></i></div><h3>EduLearn</h3><p class="card-short">Interactive learning website.</p><button class="btn-detail">View Details</button></article>
+    <article class="card" data-img="portfolio3.jpg" data-title="SmartVision" data-tech="Python, TensorFlow" data-purpose="Understand ML pipeline." data-desc="CNN-based image recognition."><div class="card-top"><i class="fa-solid fa-brain"></i></div><h3>SmartVision</h3><p class="card-short">Image recognition project.</p><button class="btn-detail">View Details</button></article>
+    <article class="card" data-img="portfolio4.jpg" data-title="SmartBot" data-tech="Arduino, Sensors" data-purpose="Build interactive robot." data-desc="Robot that senses and responds."><div class="card-top"><i class="fa-solid fa-robot"></i></div><h3>SmartBot</h3><p class="card-short">Interactive robot project.</p><button class="btn-detail">View Details</button></article>
+  </div>
+</section>
+
+<section id="contact" class="section reveal">
+  <h2>Contact</h2>
+  <div class="contact-panel">
+    <form id="contactForm" class="contact-form" onsubmit="return false;">
+      <div class="row"><div class="field"><label for="name">Name</label><input id="name" type="text" required></div><div class="field"><label for="email">Email</label><input id="email" type="email" required></div></div>
+      <div class="field"><label for="message">Message</label><textarea id="message" rows="5" required></textarea></div>
+      <div class="actions"><button id="sendBtn" class="btn-primary">Send Message</button></div>
+    </form>
+    <div class="contact-info"><div class="info-block"><h4>Contact Info</h4><p>Email: <a href="mailto:wafi@example.com">wafi@example.com</a></p></div></div>
+  </div>
+</section>
+
+</main>
+<footer class="footer"><div class="footer-inner"><div class="footer-name neon">Wafi Muzzaki</div></div></footer>
+
+<div id="modal" class="modal" aria-hidden="true"><div class="modal-content"><button id="modalClose" class="modal-close">✕</button><div class="modal-body"><img id="modalImg" src=""><div class="modal-text"><h3 id="modalTitle"></h3><p id="modalTech"></p><p id="modalDesc"></p><p id="modalPurpose"></p></div></div></div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
